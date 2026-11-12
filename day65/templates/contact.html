@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto | Day 65</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <div class="brand">MrDeybby</div>
+        <div class="nav-links">
+          <a href="{{ url_for('index') }}">Inicio</a>
+          <a href="{{ url_for('index') }}#sobre-mi">Sobre mí</a>
+          <a href="{{ url_for('index') }}#proyectos">Proyectos</a>
+          <a href="{{ url_for('contact') }}">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container contact-page">
+      <section class="contact-card">
+        <h1>Formulario de contacto</h1>
+        <p>Deja tus comentarios, sugerencias o ideas para mejorar el proyecto.</p>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}
+            {% for category, message in messages %}
+              <div class="flash flash-{{ category }}">{{ message }}</div>
+            {% endfor %}
+          {% endif %}
+        {% endwith %}
+
+        <form method="POST" action="{{ url_for('contact') }}" class="contact-form">
+          <label>
+            Nombre
+            <input type="text" name="name" placeholder="Tu nombre" required />
+          </label>
+
+          <label>
+            Correo electrónico
+            <input type="email" name="email" placeholder="tu@email.com" required />
+          </label>
+
+          <label>
+            Retroalimentación
+            <textarea name="message" rows="5" placeholder="Escribe tu comentario..." required></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

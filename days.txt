@@ -62,3 +62,6 @@ Day 61: Social media data extractor
 Day 62: Automatic backup tool
 Day 63: Movie Recommender
 Day 64: PDF Merger
+Day 65: backend for web portfolio
+Day 66: Flashcard app
+Day 67: Stock market panel

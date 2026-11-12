@@ -1,0 +1,12 @@
+[
+  {
+    "question": "¿Qué es Flask?",
+    "answer": "Es un framework ligero de Python para crear aplicaciones web.",
+    "learned": false
+  },
+  {
+    "question": "¿Qué significa HTML?",
+    "answer": "HyperText Markup Language, lenguaje de marcado para páginas web.",
+    "learned": true
+  }
+]

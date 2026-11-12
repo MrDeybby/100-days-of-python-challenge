@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio | Day 65</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <div class="brand">MrDeybby</div>
+        <div class="nav-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="{{ url_for('contact') }}">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <p class="eyebrow">Desarrollador Backend + Frontend</p>
+            <h1>Construyo experiencias web funcionales y modernas.</h1>
+            <p>
+              Soy MrDeybby, un desarrollador creativo apasionado por crear soluciones con Python,
+              Flask y diseño limpio para proyectos personales y profesionales.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+              <a class="btn btn-secondary" href="{{ url_for('contact') }}">Contáctame</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="profile-badge">AD</div>
+            <ul>
+              <li>Python</li>
+              <li>Flask</li>
+              <li>HTML + CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre-mi" class="section container">
+        <h2>Sobre mí</h2>
+        <p>
+          Me especializo en crear aplicaciónes web con una base sólida en backend,
+          buenas prácticas y una experiencia visual clara para el usuario. Mi objetivo es
+          transformar ideas en productos útiles, rápidos y bien estructurados.
+        </p>
+      </section>
+
+      <section id="proyectos" class="section alt-bg">
+        <div class="container">
+          <h2>Proyectos destacados</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <h3>Dashboard de ventas</h3>
+              <p>Panel para monitorear métricas, análisis y reportes en tiempo real.</p>
+            </article>
+            <article class="project-card">
+              <h3>Sistema de tareas</h3>
+              <p>Gestión de tareas con persistencia local y flujo eficiente para usuarios.</p>
+            </article>
+            <article class="project-card">
+              <h3>Portafolio personal</h3>
+              <p>Proyecto web con diseño atractivo y estructura Flask lista para expandirse.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <span>© 2026 MrDeybby</span>
+        <a href="{{ url_for('contact') }}">Retroalimentación</a>
+      </div>
+    </footer>
+  </body>
+</html>
