@@ -65,3 +65,6 @@ Day 64: PDF Merger
 Day 65: backend for web portfolio
 Day 66: Flashcard app
 Day 67: Stock market panel
+Day 68: Task planner
+Day 69: Currency converter
+Day 70: Data visualizer
