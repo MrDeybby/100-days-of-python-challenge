@@ -68,3 +68,14 @@ Day 67: Stock market panel
 Day 68: Task planner
 Day 69: Currency converter
 Day 70: Data visualizer
+Day 71: Spam detector
+Day 72: Sentiment analyzer
+Day 73: Handwritten digit recognition
+Day 74: Voice assistant
+Day 75: Face detection app
+Day 76: Simple recommendation system
+Day 77: AI chatbot with NLP
+Day 78: Object detection app
+Day 79: Language translator
+Day 80: Fake news detector
+Day 81: Linear Regression
