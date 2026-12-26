@@ -79,3 +79,29 @@ Day 78: Object detection app
 Day 79: Language translator
 Day 80: Fake news detector
 Day 81: Linear Regression
+Day 82: Ridge and Lasso Regression
+Day 83. Polynomial regression
+Day 84. Logistic regression
+Day 85. K-Nearest Neighbors (KNN)
+Day 86. Support Vector Machines (SVM)
+Day 87. Decision trees
+Day 88. Random Forests
+Day 89. Gradient boosting
+Day 90. Naive Bayes
+Day 91. K-Means clustering
+Day 92. Hierarchical clustering
+Day 93. DBSCAN
+Day 94. Gaussian Mixture Models (GMM)
+Day 95. Principal Component Analysis (PCA)
+Day 96. t-SNE (t-Distributed Stochastic Neighbor Embedding)
+Day 97. Autoencoders
+Day 98. Self-training
+Day 99. Q-learning
+Day 100. Deep Q-Networks (DQN)
+Day 101. Policy Gradient methods
+Day 102. One-Class SVM
+Day 103. Isolation Forests
+Day 104. Convolutional Neural Networks (CNNs)
+Day 105. Recurrent Neural Networks (RNNs)
+Day 106. Long Short-Term Memory (LSTM)
+Day 107. Transformers
